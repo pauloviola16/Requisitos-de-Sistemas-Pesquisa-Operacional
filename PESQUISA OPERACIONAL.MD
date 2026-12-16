@@ -8,7 +8,7 @@
 **Apareceu várias vezes nos simulados.**
 
 - `Max Z`: encontrar o maior lucro ou resultado.
-- `Min Z`: encontrar o menor cust
+- `Min Z`: encontrar o menor custo.
 - `≤`: não pode ultrapassar.
 - `≥`: precisa atingir pelo menos aquele valor.
 - `x1, x2 ≥ 0`: não aceita valores negativos.
